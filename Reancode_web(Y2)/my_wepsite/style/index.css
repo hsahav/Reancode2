@@ -1,0 +1,604 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+body {
+  background-color: #f5f7fa;
+  color: #4d4d4d;
+}
+.main-header {
+  background-color: #ffffff;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+  position: fixed;
+  width: 100%;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+}
+.content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 15px 20px;
+}
+.title h1 {
+  font-size: 24px;
+}
+.main-nav {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+.nav-link {
+  text-decoration: none;
+  color: #18191f;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+.nav-link:hover {
+  color: #4caf4f;
+}
+.register-nav {
+  text-decoration: none;
+  background-color: #4caf4f;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 4px;
+  font-weight: 500;
+  transition: background 0.3s;
+}
+.register-nav:hover {
+  background-color: #388e3c;
+}
+.container {
+  max-width: 100vw;
+  margin: 120px auto 60px auto;
+  padding: 0 20px;
+}
+.hero-content {
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+.hero-image {
+  flex: 1;
+  text-align: center;
+}
+.img-fluid {
+  max-width: 100%;
+  height: auto;
+}
+.hero-text {
+  flex: 1;
+  margin-left: 100px;
+}
+.heading {
+  font-size: 48px;
+  color: #4d4d4d;
+  line-height: 1.2;
+  margin-bottom: 16px;
+}
+.highlight {
+  color: #4caf4f;
+}
+.description {
+  font-size: 16px;
+  color: #717171;
+  margin-bottom: 32px;
+}
+.btn-register {
+  background-color: #4caf4f;
+  color: white;
+  border: none;
+  padding: 14px 32px;
+  font-size: 16px;
+  font-weight: 500;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+.btn-register:hover {
+  background-color: #388e3c;
+}
+@media (max-width: 768px) {
+  body {
+    max-width: 500px;
+  }
+  .content {
+    flex-direction: column;
+    gap: 15px;
+  }
+  .main-nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+  .container {
+    max-width: 500px;
+    margin-top: 180px;
+  }
+  .hero-content {
+    flex-direction: column;
+    text-align: center;
+    gap: 30px;
+  }
+  .heading {
+    font-size: 32px;
+  }
+  .description {
+    margin-bottom: 24px;
+  }
+  .hero-text {
+    flex: 1;
+    position: relative;
+    right: 50px;
+  }
+  .hero-image {
+    flex: 1;
+    width: 300px;
+  }
+}
+.our {
+  width: 1480px;
+  padding: 0 20px;
+  background-color: rgb(255, 255, 255);
+  text-align: center;
+  position: relative;
+  right: 17px;
+  top: 120px;
+}
+
+.logo-img {
+  display: flex;
+  justify-content: space-evenly;
+  flex-direction: row;
+  position: relative;
+  right: 25px;
+}
+.logo {
+  width: 40px;
+  align-items: center;
+  margin-top: 40px;
+}
+.text-our {
+  position: relative;
+  top: 20px;
+}
+.text-our p {
+  margin-top: 10px;
+}
+.text-our2 {
+  margin-top: 30px;
+}
+.text-our2 p {
+  margin-top: 10px;
+}
+.box-our {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 10px;
+  max-width: 1200px;
+  margin: 100px auto 60px auto;
+  padding: 0 20px;
+  position: relative;
+  left: 50px;
+}
+.box-img {
+  width: 40px;
+  position: relative;
+  left: 100px;
+  top: 20px;
+}
+.box {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 10px;
+  width: 250px;
+  height: 250px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+  border-radius: 4px;
+  justify-content: center;
+}
+.box p {
+  position: relative;
+  bottom: 20px;
+}
+.unseen {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  max-width: 1200px;
+  padding: 0 20px;
+  position: relative;
+  top: 50px;
+}
+.text-unseen {
+  max-width: 600px;
+  padding: 0 10px;
+  text-align: left;
+}
+.text-unseen p {
+  margin-top: 10px;
+}
+.unseen-img {
+  width: 350px;
+  position: relative;
+  left: 6rem;
+  bottom: 30px;
+}
+.unseen-btn {
+  position: relative;
+  top: 15px;
+  background-color: #4caf4f;
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  font-size: 12px;
+  font-weight: 500;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+.unseen-btn:hover {
+  background-color: #388e3c;
+}
+@media (max-width: 768px) {
+  .our {
+    position: relative;
+    right: 120px;
+  }
+  .box-our {
+    max-width: 500px;
+  }
+  .box {
+    position: relative;
+    right: 340px;
+  }
+  .text-our {
+    position: relative;
+    top: 20px;
+    right: 400px;
+  }
+  .text-our p {
+    margin-top: 10px;
+  }
+  .text-our2 {
+    margin-top: 30px;
+    position: relative;
+    right: 400px;
+  }
+  .text-our2 p {
+    margin-top: 10px;
+  }
+
+  .logo-img {
+    display: flex;
+    justify-content: space-evenly;
+    width: 500px;
+    position: relative;
+    left: 60px;
+  }
+
+  .logo {
+    width: 30px;
+    margin-left: 0px;
+  }
+  .unseen {
+    width: 500px;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: 30px;
+  }
+  .text-unseen {
+    font-size: 14px;
+    position: relative;
+    bottom: 80px;
+    right: 0px;
+    left: 80px;
+  }
+  .img-unseen {
+    width: 300px;
+    position: relative;
+    left: 10px;
+  }
+  .unseen-btn {
+    position: relative;
+    margin-bottom: 20px;
+  }
+}
+.local {
+  max-width: 1200px;
+  margin: 200px auto 60px auto;
+  padding: 0 20px;
+  align-items: center;
+  margin-right: 60px;
+}
+
+.text-local span {
+  color: #4caf4f;
+}
+.local-img {
+  width: 40px;
+  height: 40px;
+}
+.product {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 10px;
+  width: 500px;
+  position: relative;
+  bottom: 6rem;
+  left: 40rem;
+}
+.pro-box {
+  display: flex;
+  gap: 20px;
+}
+@media (max-width: 768px) {
+  .local {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    width: 500px;
+    height: 300px;
+  }
+  .product {
+    position: relative;
+    bottom: 100px;
+    left: 10px;
+  }
+  .local-img {
+    height: 38px;
+  }
+  .text-local {
+    position: relative;
+    right: 50px;
+  }
+}
+.des-content {
+  position: relative;
+  bottom: 110px;
+  right: 20px;
+  width: 1480px;
+  background: #ffffff;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+.des-img {
+  position: relative;
+  left: 100px;
+  width: 350px;
+}
+.des-text {
+  position: relative;
+  right: 100px;
+  max-width: 650px;
+}
+.des-btn {
+  position: relative;
+  top: 25px;
+  background-color: #4caf4f;
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  font-size: 12px;
+  font-weight: 500;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+@media (max-width: 768px) {
+  .des-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    width: 500px;
+  }
+  .des-text {
+    position: relative;
+    bottom: 50px;
+    width: 400px;
+    margin-left: 140px;
+    font-size: 1rem;
+  }
+  .des-text p {
+    font-size: 0.7rem;
+  }
+  .des-imag {
+    position: relative;
+    right: 200px;
+    width: 200px;
+  }
+}
+.hero-tesla {
+  max-width: 1200px;
+  margin: 10px auto 60px auto;
+  padding: 0 20px;
+  position: relative;
+  bottom: 40px;
+}
+.hero-tesla {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  left: 70px;
+}
+.tesla-text {
+  text-align: left;
+  max-width: 700px;
+  position: relative;
+  right: 100px;
+}
+.tesla-text h2 {
+  font-weight: 500;
+  margin-top: 0.5rem;
+  margin-bottom: 0.5rem;
+  color: #4caf4f;
+}
+.tesla-logo {
+  display: flex;
+  justify-content: space-evenly;
+  flex-direction: row;
+  align-items: center;
+  position: relative;
+  right: 40px;
+}
+.logo2 {
+  width: 30px;
+  align-items: center;
+  margin-top: 1.5rem;
+}
+.tesla-btn {
+  color: #4caf4f;
+  font-size: 20px;
+  font-weight: 600;
+  margin-top: 30px;
+  text-align: center;
+}
+.tesla-img {
+  width: 350px;
+  height: 230px;
+  border-radius: 5px;
+  position: relative;
+  right: 60px;
+}
+@media (max-width: 1200px) {
+  .hero-tesla {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    height: 450px;
+  }
+  .tesla-text {
+    position: relative;
+    bottom: 30px;
+    right: 80px;
+  }
+  .tesla-text p {
+    font-size: 12px;
+  }
+  .tesla-logo {
+    position: relative;
+    right: 10px;
+  }
+  .tesla-img {
+    position: relative;
+    right: 80px;
+    bottom: 20px;
+    height: 220px;
+  }
+}
+.hero-car {
+  width: 1480px;
+  margin: 120px auto 60px auto;
+  background-color: #ffffff;
+  position: relative;
+  right: 20px;
+}
+.car-text {
+  width: 600px;
+  text-align: center;
+  position: relative;
+  top: 20px;
+  left: 400px;
+}
+.car-text p {
+  margin-top: 10px;
+}
+.car-block {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 10px;
+  max-width: 1200px;
+  margin: 120px auto 60px auto;
+  padding: 25px 20px;
+  position: relative;
+  bottom: 60px;
+  left: 30px;
+}
+.bk {
+  width: 300px;
+  height: 200px;
+}
+.bk-text {
+  width: 200px;
+  height: 120px;
+  background-color: #f5f7fa;
+  font-size: 12px;
+  text-align: center;
+  position: relative;
+  bottom: 70px;
+  left: 50px;
+  border: 2px solid #388e3c9f;
+  border-radius: 4px;
+  box-shadow: 0px 0px 10px 4px #a9adc696;
+}
+.bk-text h3 {
+  margin-top: 10px;
+  font-weight: 500;
+}
+.bk-text p {
+  color: #4caf4f;
+  font-weight: 500;
+  font-size: 14px;
+  margin-top: 15px;
+}
+.bk-imag {
+  width: 300px;
+  border-radius: 4px;
+}
+@media (max-width: 768px) {
+  .car-text {
+    width: 450px;
+    text-align: center;
+    position: relative;
+    top: 10px;
+    left: 0px;
+  }
+  .car-block {
+    width: 500px;
+    margin-top: 70px;
+    margin-left: 30px;
+  }
+  .bk {
+    margin-bottom: 60px;
+  }
+  .car-text {
+    margin-left: 20px;
+  }
+  .car-text p {
+    font-size: 12px;
+  }
+}
+.last {
+  width: 1200px;
+  margin: 10px auto 60px auto;
+}
+.text-lt {
+  text-align: center;
+  font-size: 26px;
+}
+@media (max-width: 1000px) {
+  .last {
+    width: 400px;
+  }
+  .text-lt {
+    text-align: left;
+    font-size: 20px;
+  }
+}
